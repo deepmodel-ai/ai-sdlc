@@ -27,4 +27,4 @@ The prompts, rules, and patterns that guide AI-native development should not be 
 
 ---
 
-*From [The AI SDLC Manifesto](MANIFESTO.md) — published by [Deepmodel AI](https://deepmodel.ai) under CC BY 4.0.*
+*From [The AI SDLC Manifesto](MANIFESTO.md) — licensed under [CC BY 4.0](LICENSE).*

@@ -151,4 +151,4 @@ The tools changed. The job didn't.
 
 ---
 
-*By Himakara Pieris, Founder, [Deepmodel AI](https://deepmodel.ai).*
+*Originally authored by Himakara Pieris, [deepmodel.ai](https://deepmodel.ai). Contributions welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).*

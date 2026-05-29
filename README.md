@@ -24,6 +24,7 @@ The AI SDLC structures development around explicit control points — moments wh
 - [Manifesto](MANIFESTO.md) — read the manifesto
 - [Principles](PRINCIPLES.md) — learn the key principles
 - [In Practice](IN-PRACTICE.md) — see the workflow
+- [Contributing](CONTRIBUTING.md) — how to engage
 
 > [!NOTE]
 > The tools changed. The job didn't. **Support the AI SDLC manifesto by starring this repo.**

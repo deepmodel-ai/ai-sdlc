@@ -1,0 +1,141 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="AI SDLC — Phase Arc" id="ai-sdlc-phase-arc">
+    <mxGraphModel dx="1455" dy="675" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=18;fontStyle=1;" value="The AI SDLC — Phase Arc" vertex="1">
+          <mxGeometry height="32" width="1360" x="20" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontStyle=2;fontColor=#555555;" value="New requirements enter. The developer advances each gate. The AI executes within each phase." vertex="1">
+          <mxGeometry height="18" width="1360" x="20" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="entry" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#aaaaaa;fontSize=11;fontStyle=1;" value="New&#xa;requirement" vertex="1">
+          <mxGeometry height="48" width="78" x="10" y="101" as="geometry" />
+        </mxCell>
+        <mxCell id="done" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontStyle=1;" value="Shipped &amp;&#xa;documented" vertex="1">
+          <mxGeometry height="48" width="88" x="1340" y="101" as="geometry" />
+        </mxCell>
+        <mxCell id="row-dev-lbl" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;fontStyle=1;fontColor=#3d6eb5;" value="Developer" vertex="1">
+          <mxGeometry height="35" width="78" x="10" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="row-ai-lbl" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;fontStyle=1;fontColor=#b38600;" value="AI" vertex="1">
+          <mxGeometry height="35" width="78" x="10" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="p-specify" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=15;fontStyle=1;strokeWidth=2;" value="Specify" vertex="1">
+          <mxGeometry height="72" width="130" x="100" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p-plan" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=15;fontStyle=1;strokeWidth=2;" value="Plan" vertex="1">
+          <mxGeometry height="72" width="130" x="362" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p-build" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=15;fontStyle=1;strokeWidth=2;" value="Build" vertex="1">
+          <mxGeometry height="72" width="130" x="624" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p-validate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=15;fontStyle=1;strokeWidth=2;" value="Validate" vertex="1">
+          <mxGeometry height="72" width="130" x="916" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p-ship" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=15;fontStyle=1;strokeWidth=2;" value="Ship" vertex="1">
+          <mxGeometry height="72" width="130" x="1178" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="g1" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;strokeWidth=2;verticalAlign=middle;" value="Spec&#xa;approved" vertex="1">
+          <mxGeometry height="60" width="106" x="244" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;strokeWidth=2;verticalAlign=middle;" value="Plan&#xa;approved" vertex="1">
+          <mxGeometry height="60" width="106" x="506" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="g-ai" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontSize=9;fontStyle=1;strokeWidth=2;verticalAlign=middle;fixedSize=1;" value="Quality gate&#xa;spec · security&#xa;coverage" vertex="1">
+          <mxGeometry height="66" width="138" x="766" y="91" as="geometry" />
+        </mxCell>
+        <mxCell id="g3" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;strokeWidth=2;verticalAlign=middle;" value="PR&#xa;approved" vertex="1">
+          <mxGeometry height="60" width="106" x="1060" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-e-s" edge="1" parent="1" source="entry" style="html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#555555;" target="p-specify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-s-g1" edge="1" parent="1" source="p-specify" style="html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#555555;" target="g1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-g1-p" edge="1" parent="1" source="g1" style="html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#555555;" target="p-plan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-p-g2" edge="1" parent="1" source="p-plan" style="html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#555555;" target="g2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-g2-b" edge="1" parent="1" source="g2" style="html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#555555;" target="p-build">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-b-gai" edge="1" parent="1" source="p-build" style="html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#555555;" target="g-ai">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-gai-v" edge="1" parent="1" source="g-ai" style="html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#555555;" target="p-validate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-v-g3" edge="1" parent="1" source="p-validate" style="html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#555555;" target="g3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-g3-sh" edge="1" parent="1" source="g3" style="html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#555555;" target="p-ship">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-sh-done" edge="1" parent="1" source="p-ship" style="html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;strokeWidth=2;strokeColor=#82b366;" target="done">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="d-specify" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontColor=#3d6eb5;" value="describes work, answers Q&amp;A" vertex="1">
+          <mxGeometry height="35" width="130" x="100" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="d-plan" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontColor=#3d6eb5;" value="reviews &amp; edits the plan" vertex="1">
+          <mxGeometry height="35" width="130" x="362" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="d-build" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontColor=#3d6eb5;" value="reviews &amp; commits each phase ↻" vertex="1">
+          <mxGeometry height="35" width="130" x="624" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="d-validate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontColor=#3d6eb5;" value="reviews PR, requests changes" vertex="1">
+          <mxGeometry height="35" width="130" x="916" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="d-ship" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontColor=#3d6eb5;" value="merges PR, confirms publish" vertex="1">
+          <mxGeometry height="35" width="130" x="1178" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="a-specify" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontColor=#b38600;" value="drafts spec from description" vertex="1">
+          <mxGeometry height="35" width="130" x="100" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="a-plan" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontColor=#b38600;" value="generates phased task list" vertex="1">
+          <mxGeometry height="35" width="130" x="362" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="a-build" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontColor=#b38600;" value="implements, stops &amp; reports" vertex="1">
+          <mxGeometry height="35" width="130" x="624" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="a-validate" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontColor=#b38600;" value="drafts PR body from commits" vertex="1">
+          <mxGeometry height="35" width="130" x="916" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="a-ship" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;fontColor=#b38600;" value="tags release, publishes" vertex="1">
+          <mxGeometry height="35" width="130" x="1178" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="needs-work" edge="1" parent="1" source="g-ai" style="html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#c0392b;strokeWidth=1;dashed=1;endArrow=block;endFill=1;fontSize=9;fontColor=#c0392b;fontStyle=3;" target="p-build" value="NEEDS WORK — return to Build">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="835" y="268" />
+              <mxPoint x="689" y="268" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="repo-line" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#82b366;strokeWidth=2;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="100" y="298" as="sourcePoint" />
+            <mxPoint x="1390" y="298" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="repo-label" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=top;fontSize=10;fontColor=#82b366;fontStyle=3;" value="Context accumulates in the repository — specs, plans, decisions, code, release notes" vertex="1">
+          <mxGeometry height="18" width="1290" x="100" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-hdr" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=11;fontStyle=1;" value="Verification surfaces:" vertex="1">
+          <mxGeometry height="24" width="160" x="100" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-human" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;strokeWidth=1;" value="Developer decision (human gate)" vertex="1">
+          <mxGeometry height="50" width="196" x="268" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-auto" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#d79b00;fontSize=10;strokeWidth=1;fixedSize=1;" value="Automated quality gate (AI-run)" vertex="1">
+          <mxGeometry height="42" width="196" x="478" y="330" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
